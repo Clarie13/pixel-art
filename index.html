@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cowboy Platformer</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    canvas {
+      display: block;
+      image-rendering: pixelated;
+      border: 2px solid #333;
+    }
+    #ui {
+      color: #fff;
+      font-family: monospace;
+      font-size: 14px;
+      margin-bottom: 8px;
+      letter-spacing: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div id="ui">← → to move &nbsp;|&nbsp; SPACE to jump</div>
+  <canvas id="game" width="512" height="288"></canvas>
+  <script src="game.js"></script>
+</body>
+</html>
